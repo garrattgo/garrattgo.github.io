@@ -36,6 +36,7 @@ footer a{color:#fff}
 /* Switch between "pending" and "live" by changing the class on the <body> tag */
 .live-only{display:none}
 body.live .live-only{display:block}
+body.live li.live-only{display:list-item}
 body.live .pending-only{display:none}
 </style>
 </head>
@@ -66,7 +67,8 @@ body.live .pending-only{display:none}
 <section>
 <h2>How booking works</h2>
 <ul>
-<li><strong>Telephone only.</strong> Call us to book. We take bookings by phone, not by email or message.</li>
+<li class="pending-only"><strong>Telephone only.</strong> When we open, you will book by phone. We will not take bookings by email or message.</li>
+<li class="live-only"><strong>Telephone only.</strong> Call us to book. We take bookings by phone, not by email or message.</li>
 <li><strong>Fixed fare.</strong> We quote your fare when you book. It does not change on the day.</li>
 <li><strong>Pay before you travel.</strong> Payment is by bank transfer before your journey begins.</li>
 <li><strong>Cancelling.</strong> Cancel with at least 24 hours' notice for a refund, less a 10% fee. If your driver cancels, we find you a replacement or refund you in full.</li>
