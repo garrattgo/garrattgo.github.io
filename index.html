@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garratt Go Ltd | Pre-booked private hire, London</title>
+<meta name="description" content="Garratt Go Ltd, pre-booked private hire in London. Fixed fares, quoted before you travel. Book by telephone.">
+<style>
+:root{--navy:#12263f;--ink:#1d2733;--accent:#f2b134;--bg:#f6f7f9;--card:#fff;--muted:#5b6672}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding:18px 20px}
+.logo{font-weight:700;font-size:1.25rem;letter-spacing:.02em}
+.logo span{color:var(--accent)}
+.hero{background:var(--navy);color:#fff;padding:36px 0 56px}
+.hero h1{font-size:2rem;line-height:1.2;margin:0 0 12px}
+.hero p{font-size:1.1rem;max-width:560px;margin:0 0 22px;color:#dfe6ee}
+.btn{display:inline-block;background:var(--accent);color:#12263f;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:8px}
+.btn:focus,a:focus{outline:3px solid #fff;outline-offset:2px}
+.notice{background:#fff3d6;border-left:6px solid var(--accent);padding:14px 18px;margin:-28px 0 0;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.08);color:#4a3a10}
+section{padding:36px 0 4px}
+h2{font-size:1.4rem;margin:0 0 12px;color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border-radius:10px;padding:18px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.card h3{margin:0 0 6px;font-size:1.05rem;color:var(--navy)}
+.card p{margin:0;color:var(--muted)}
+ul{padding-left:20px}
+li{margin:6px 0}
+.contact{background:var(--card);border-radius:10px;padding:20px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.contact a{color:var(--navy);font-weight:700}
+.tel{font-size:1.5rem}
+footer{margin-top:44px;background:var(--navy);color:#cbd5e1;font-size:.9rem;padding:24px 0}
+footer a{color:#fff}
+/* Switch between "pending" and "live" by changing the class on the <body> tag */
+.live-only{display:none}
+body.live .live-only{display:block}
+body.live .pending-only{display:none}
+</style>
+</head>
+<!-- AFTER your TfL operator licence is granted, change class="pending" below to class="live",
+     then add your licence number where shown in the footer. -->
+<body class="pending">
+<header><div class="wrap"><div class="logo">Garratt <span>Go</span></div></div></header>
+
+<div class="hero"><div class="wrap">
+<h1>Pre-booked private hire in London</h1>
+<p class="live-only">Fixed fares, quoted before you travel. Book by telephone with Garratt Go Ltd.</p>
+<p class="pending-only">Fixed fares, quoted before you travel. Garratt Go Ltd is opening soon.</p>
+<a class="btn live-only" href="tel:+442081914255">Call 020 8191 4255</a>
+</div></div>
+
+<div class="wrap">
+<div class="notice pending-only"><strong>Opening soon.</strong> We are not yet taking bookings. This page will be updated when our London private hire operator licence has been granted.</div>
+
+<section>
+<h2>What we offer</h2>
+<div class="grid">
+<div class="card"><h3>Airport transfers</h3><p>Pre-booked journeys to and from the London airports.</p></div>
+<div class="card"><h3>Evenings out and events</h3><p>Pre-booked travel for nights out, events and celebrations.</p></div>
+<div class="card"><h3>Local journeys</h3><p>Pre-booked trips around London.</p></div>
+</div>
+</section>
+
+<section>
+<h2>How booking works</h2>
+<ul>
+<li><strong>Telephone only.</strong> Call us to book. We take bookings by phone, not by email or message.</li>
+<li><strong>Fixed fare.</strong> We quote your fare when you book. It does not change on the day.</li>
+<li><strong>Pay before you travel.</strong> Payment is by bank transfer before your journey begins.</li>
+<li><strong>Cancelling.</strong> Cancel with at least 24 hours' notice for a refund, less a 10% fee. If your driver cancels, we find you a replacement or refund you in full.</li>
+</ul>
+<p>Full details are in our <a href="terms.pdf">passenger terms and privacy notice (PDF)</a>.</p>
+</section>
+
+<section>
+<h2>Contact</h2>
+<div class="contact">
+<div class="live-only">
+<p class="tel"><a href="tel:+442081914255">020 8191 4255</a></p>
+<p><strong>Booking line hours:</strong> Friday to Sunday, 19:00 to 22:00, and until any journeys in progress have finished.</p>
+</div>
+<p>Email: <a href="mailto:info@garrattgo.co.uk">info@garrattgo.co.uk</a> (for questions and complaints, not bookings). We acknowledge complaints within 2 working days.</p>
+</div>
+</section>
+</div>
+
+<footer><div class="wrap">
+<p><strong>Garratt Go Ltd</strong>. Registered in England and Wales, company number 17539702. Registered office: Suite RA01, 195-197 Wood Street, London E17 3NU. Registered with the ICO, registration number ZC309239.</p>
+<p class="live-only"><!-- Add your licence details here once granted, exactly as shown on your TfL licence --></p>
+<p><a href="terms.pdf">Terms and privacy notice</a></p>
+</div></footer>
+</body>
+</html>
